@@ -1,0 +1,49 @@
+.cta {
+  background: #0078ff;
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.cta-content p {
+  margin-top: 10px;
+  color: #e0e0e0;
+}
+
+.cta-form {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cta-form input {
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  width: 250px;
+}
+
+.cta-form button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #fff;
+  color: #0078ff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-form button:hover {
+  background: #e0e0e0;
+}
+
+/* Responsivo */
+@media (max-width: 500px) {
+  .cta-form input {
+    width: 100%;
+  }
+}

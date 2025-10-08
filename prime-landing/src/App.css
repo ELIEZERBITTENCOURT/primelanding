@@ -1,0 +1,17 @@
+/* Espaçamento padrão entre seções */
+.section {
+  padding: 80px 20px;
+}
+
+/* Responsividade: reduz padding em telas menores */
+@media (max-width: 768px) {
+  .section {
+    padding: 60px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 40px 12px;
+  }
+}

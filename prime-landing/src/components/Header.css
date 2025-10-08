@@ -1,0 +1,43 @@
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid #eaeaea;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.4rem;
+  color: #0078ff;
+}
+
+.nav a {
+  margin-left: 20px;
+  color: #464545;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  color: #0078ff;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .header-content {
+    flex-direction: column;
+  }
+}
